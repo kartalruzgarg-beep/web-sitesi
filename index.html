@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Web Sitesi Tasarımı | Marka Adı</title>
-<meta name="description" content="Küçük işletmeler, girişimler ve kişisel markalar için hızlı, mobil uyumlu web siteleri. Paketleri inceleyin, WhatsApp’tan teklif alın.">
+<title>Websitesi Tasarımı | Marka Adı</title>
+<meta name="description" content="Küçük işletmeler, girişimler ve kişisel markalar için hızlı, mobil uyumlu websiteleri. Paketleri inceleyin, WhatsApp’tan teklif alın.">
 <meta name="theme-color" content="#0e0a12">
-<meta name="claude:search" content="Web sitesi tasarımı ve satışı yapan bir hizmetin tek sayfalık tanıtım sitesi. Hizmetler, çalışma süreci, paket fiyatları, sık sorulan sorular ve teklif alma formu var. Siyah zeminli, mor ve mavi vurgulu, animasyonlu modern bir landing page.">
-<script>document.documentElement.classList.add('js')</script>
+<meta name="claude:search" content="Websitesi tasarımı ve satışı yapan bir hizmetin tek sayfalık tanıtım sitesi. Hizmetler, çalışma süreci, paket fiyatları, sık sorulan sorular ve teklif alma formu var. Siyah zeminli, mor ve mavi vurgulu, animasyonlu modern bir landing page.">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('site-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <style>
 /* Unslopped with unslop by Damir Sokolovsky (@heydamir), CC BY 4.0 */
 :root{
@@ -48,7 +48,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rg
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
 nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .logo{font:500 1.125rem/1 var(--serif);text-decoration:none}
-.logo::after{content:"";display:inline-block;width:6px;height:6px;margin-left:3px;border-radius:50%;background:var(--grad)}
+.logo::after{content:"";display:inline-block;width:6px;height:6px;margin-left:4px;border-radius:50%;background:var(--grad)}
 nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 nav ul a{position:relative;text-decoration:none;color:var(--ink2);font-size:.9375rem;transition:color .2s var(--ease)}
 nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:1px;background:var(--grad);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s var(--ease)}
@@ -59,7 +59,7 @@ nav ul a:hover::after{transform:scaleX(1)}
 
 /* Buttons */
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 20px;border-radius:10px;border:1px solid transparent;background:var(--grad);background-size:150% 100%;background-position:0 0;color:#14091a;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;transition:background-position .4s var(--ease),box-shadow .3s var(--ease),transform .15s var(--ease),border-color .2s var(--ease),background-color .2s var(--ease)}
-.btn:hover{background-position:100% 0;box-shadow:0 10px 32px -10px rgba(255,61,139,.7)}
+.btn:hover{background-position:100% 0}
 .btn:active{transform:scale(.98)}
 .btn .ar{display:inline-block;transition:transform .3s var(--ease)}
 .btn:hover .ar{transform:translateX(4px)}
@@ -91,7 +91,7 @@ nav ul a:hover::after{transform:scaleX(1)}
 .url{display:flex;align-items:center;gap:12px;height:40px;padding:0 12px;background:var(--raised);border-bottom:1px solid var(--line)}
 .dots{display:flex;gap:6px}
 .dots i{width:8px;height:8px;border-radius:50%;background:var(--line2)}
-.addr{display:flex;align-items:center;gap:8px;height:24px;padding:0 10px;border-radius:6px;background:var(--surface);font:12px/1 var(--mono);color:var(--ink2);min-width:0;flex:0 1 260px;white-space:nowrap;overflow:hidden}
+.addr{display:flex;align-items:center;gap:8px;height:24px;padding:0 12px;border-radius:6px;background:var(--surface);font:12px/1 var(--mono);color:var(--ink2);min-width:0;flex:0 1 260px;white-space:nowrap;overflow:hidden}
 .live{flex:none;width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(76,217,138,.5);animation:live 2.4s ease-out infinite}
 @keyframes live{70%{box-shadow:0 0 0 6px rgba(76,217,138,0)}100%{box-shadow:0 0 0 0 rgba(76,217,138,0)}}
 
@@ -131,7 +131,7 @@ main section:not(.hero) h2::before{content:"0" counter(sec);display:block;width:
 .ic{width:44px;height:44px;border-radius:12px;background:rgba(255,61,139,.14);border:1px solid rgba(255,61,139,.3);display:grid;place-items:center;margin-bottom:20px;color:#ffa0c5;transition:transform .35s var(--ease),background-color .35s var(--ease),color .35s var(--ease)}
 .ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 @media(hover:hover){
-  .lift:hover{transform:translateY(-6px);border-color:rgba(255,111,168,.45);box-shadow:0 24px 48px -24px rgba(255,61,139,.55)}
+  .lift:hover{transform:translateY(-6px);border-color:rgba(255,111,168,.45);box-shadow:0 24px 48px -24px rgba(0,0,0,.7)}
   .lift:hover .ic{transform:rotate(-6deg) scale(1.08);background:var(--c1);color:#14091a}
 }
 /* Spotlight that follows the mouse on cards */
@@ -145,11 +145,11 @@ main section:not(.hero) h2::before{content:"0" counter(sec);display:block;width:
 .th .url{height:36px}
 .mini{background:#120d17;color:#f7f2f8;padding-bottom:12px;transition:transform .5s var(--ease);transform-origin:50% 0}
 .demo .card:hover .mini{transform:scale(1.04)}
-.m-nav{padding:10px 12px;font:500 13px/1 var(--serif)}
+.m-nav{padding:8px 12px;font:500 13px/1 var(--serif)}
 .m-band{margin:0 12px;border-radius:8px;background:var(--mc);color:#14091a;padding:16px;font:400 16px/1.2 var(--serif)}
 .m-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px 12px 0}
 .m-tiles i{position:relative;height:48px;border-radius:6px;background:rgba(255,255,255,.06);font-style:normal}
-.m-tiles i span{position:absolute;left:6px;bottom:4px;font-size:12px;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.m-tiles i span{position:absolute;left:8px;bottom:4px;font-size:12px;font-variant-numeric:tabular-nums;color:var(--ink2)}
 
 /* Process */
 .about{display:grid;gap:64px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center}
@@ -200,7 +200,7 @@ main section:not(.hero) h2::before{content:"0" counter(sec);display:block;width:
 #iletisim{background:radial-gradient(520px 320px at 85% 30%,rgba(255,61,139,.12),transparent 70%)}
 .form{display:grid;gap:16px;max-width:520px}
 label{display:grid;gap:8px;font-size:.9375rem;font-weight:600}
-input,textarea{font:inherit;font-weight:400;padding:12px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--surface);color:var(--ink);transition:border-color .2s var(--ease),box-shadow .2s var(--ease)}
+input,textarea{font:inherit;font-weight:400;padding:12px 16px;border-radius:10px;border:1px solid var(--line2);background:var(--surface);color:var(--ink);transition:border-color .2s var(--ease),box-shadow .2s var(--ease)}
 input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,61,139,.25);outline:none}
 textarea{min-height:120px;resize:vertical}
 .pk{display:grid;gap:8px}
@@ -208,11 +208,11 @@ textarea{min-height:120px;resize:vertical}
 .pkg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .opt{position:relative;display:block;cursor:pointer;font-weight:400}
 .opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;cursor:pointer}
-.opt span{position:relative;display:block;padding:12px 32px 12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--surface);transition:border-color .2s var(--ease),background-color .2s var(--ease)}
+.opt span{position:relative;display:block;padding:12px 32px 12px 16px;border:1px solid var(--line2);border-radius:10px;background:var(--surface);transition:border-color .2s var(--ease),background-color .2s var(--ease)}
 .opt b{font-size:.875rem;font-weight:600}
 .opt:hover span{border-color:var(--accent)}
 .opt input:checked+span{border-color:var(--accent);background:rgba(255,61,139,.12);box-shadow:inset 0 0 0 1px var(--accent)}
-.opt input:checked+span::after{content:"✓";position:absolute;top:50%;right:10px;margin-top:-9px;width:18px;height:18px;border-radius:50%;background:var(--c1);color:#14091a;font-size:.75rem;line-height:18px;text-align:center}
+.opt input:checked+span::after{content:"✓";position:absolute;top:50%;right:12px;margin-top:-9px;width:18px;height:18px;border-radius:50%;background:var(--c1);color:#14091a;font-size:.75rem;line-height:18px;text-align:center}
 .opt input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:520px){.pkg{grid-template-columns:1fr}}
 
@@ -221,7 +221,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer a{transition:color .2s var(--ease)}
 footer a:hover{color:var(--ink)}
 .fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px -8px rgba(0,0,0,.6);z-index:25;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.fab:hover{transform:translateY(-3px);box-shadow:0 14px 28px -10px rgba(37,211,102,.6)}
+.fab:hover{transform:translateY(-3px);box-shadow:0 14px 28px -10px rgba(0,0,0,.7)}
 .fab svg{width:28px;height:28px;fill:#fff}
 
 /* Language switch and first-visit language dialog */
@@ -297,8 +297,7 @@ h1>span{animation:blur-in 1s var(--ease) both}
 h1>span:nth-child(2){animation-delay:.18s}
 h1>span:nth-child(3){animation-delay:.36s}
 @keyframes blur-in{from{opacity:0;filter:blur(14px)}}
-h1 .gt{background:linear-gradient(90deg,#ff3d8b,#ffa98a,#b69cff,#ffa98a,#ff3d8b) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;animation:blur-in 1s var(--ease) .18s both,shine 5s linear infinite}
-@keyframes shine{to{background-position:-200% 0}}
+h1 .gt{background:linear-gradient(90deg,#ff3d8b,#ffa98a,#b69cff,#ffa98a,#ff3d8b) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;animation:blur-in 1s var(--ease) .18s both}
 /* 3D tilt for the preview window and cards, driven by --rx/--ry from script */
 .float{perspective:1100px}
 .win{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--ease);will-change:transform}
@@ -308,8 +307,7 @@ h1 .gt{background:linear-gradient(90deg,#ff3d8b,#ffa98a,#b69cff,#ffa98a,#ff3d8b)
 /* Magnetic buttons */
 .btn{translate:var(--tx,0px) var(--ty,0px);transition:background-position .4s var(--ease),box-shadow .3s var(--ease),transform .15s var(--ease),border-color .2s var(--ease),background-color .2s var(--ease),translate .3s var(--ease)}
 /* Featured package: spinning gradient border and a breathing glow */
-#fiyatlar .card.hl,#fiyatlar .card.hl:hover{background:linear-gradient(var(--surface),var(--surface)) padding-box,conic-gradient(from var(--ang),#ff3d8b,#ffa98a,#b69cff,#ffa98a,#ff3d8b) border-box;animation:spin 4s linear infinite,breathe 3s ease-in-out infinite}
-@keyframes breathe{50%{box-shadow:0 0 48px -8px rgba(255,61,139,.55)}}
+#fiyatlar .card.hl,#fiyatlar .card.hl:hover{background:linear-gradient(var(--surface),var(--surface)) padding-box,conic-gradient(from var(--ang),#ff3d8b,#ffa98a,#b69cff,#ffa98a,#ff3d8b) border-box;animation:spin 4s linear infinite}
 /* Process numbers send out rings in turn */
 .step .n{position:relative}
 .step .n::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid currentColor;opacity:0;animation:ring 3s var(--ease) infinite}
@@ -327,6 +325,33 @@ main section:not(.hero){position:relative;isolation:isolate}
 }
 @keyframes drift-y{from{transform:translateY(160px) scale(.8)}to{transform:translateY(-160px) scale(1.15)}}
 @keyframes h2-track{from{letter-spacing:.06em;filter:blur(4px)}to{letter-spacing:-.01em;filter:none}}
+
+/* Light theme: same palette, deeper accents so they read on a pale ground */
+html[data-theme="light"]{
+  color-scheme:light;
+  --bg:#faf6f9; --surface:#ffffff; --raised:#f3ecf4;
+  --ink:#1a1220; --ink2:#4f4458; --muted:#6f6478;
+  --line:rgba(26,18,32,.1); --line2:rgba(26,18,32,.18);
+  --c1:#e8287a; --c2:#e07a4f; --c3:#8a6ae0;
+  --grad:linear-gradient(120deg,#e8287a,#e07a4f 55%,#8a6ae0);
+  --accent:#d81b6a;
+}
+html[data-theme="light"] header{background:rgba(250,246,249,.78)}
+html[data-theme="light"] .lm{background:rgba(250,246,249,.6)}
+html[data-theme="light"] .band{background:rgba(26,18,32,.02)}
+html[data-theme="light"] .qa:hover .q,html[data-theme="light"] .qa:focus-within .q{color:var(--ink)}
+html[data-theme="light"] .ic{background:rgba(232,40,122,.08);border-color:rgba(232,40,122,.25);color:#c2185b}
+html[data-theme="light"] h1 .gt{background-image:linear-gradient(90deg,#e8287a,#e07a4f,#8a6ae0,#e07a4f,#e8287a)}
+html[data-theme="light"] .lift:hover{box-shadow:0 24px 48px -24px rgba(26,18,32,.25)}
+html[data-theme="light"] .win{box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 32px 64px -24px rgba(26,18,32,.35)}
+html[data-theme="light"] .hero::after{opacity:.35}
+
+/* Theme toggle: sun shows in dark mode, moon in light mode */
+.thm{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line2);border-radius:8px;background:transparent;color:var(--ink2);cursor:pointer;transition:color .2s var(--ease),border-color .2s var(--ease),background-color .2s var(--ease)}
+.thm:hover{color:var(--ink);border-color:var(--accent)}
+.thm svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.thm .moon,html[data-theme="light"] .thm .sun{display:none}
+html[data-theme="light"] .thm .moon{display:block}
 
 @media(max-width:860px){
   .hero{min-height:0;padding:48px 0 64px}
@@ -364,6 +389,7 @@ main section:not(.hero){position:relative;isolation:isolate}
         <li><a href="#sss" data-en="FAQ">SSS</a></li>
       </ul>
       <div class="lang" role="group" aria-label="Dil / Language"><button type="button" data-lang="tr" aria-pressed="true">TR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <button class="thm" type="button" aria-pressed="false" aria-label="Açık tema" data-en-label="Light theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
       <button class="mb" type="button" aria-label="Menüyü aç" data-en-label="Open menu" aria-expanded="false"></button>
     </div>
   </nav></div>
@@ -372,14 +398,14 @@ main section:not(.hero){position:relative;isolation:isolate}
 <main id="top">
 <section class="hero"><div class="wrap">
   <div class="hero-copy">
-    <h1><span data-en="A fast, mobile-ready ">İşletmeniz için hızlı, mobil uyumlu bir </span><span class="gt" data-en="website">web sitesi</span><span data-en=" built for your business"></span></h1>
-    <p data-en="From first concept to launch, our team crafts websites for small businesses, startups and personal brands. Every site is effortless to manage and polished on every screen.">Küçük işletmeler, girişimler ve kişisel markalar için web sitelerini fikirden yayına kadar ekip olarak hazırlıyoruz. Siteleriniz kolay yönetilir ve her ekranda kusursuz görünür.</p>
+    <h1><span data-en="A fast, mobile-ready ">İşletmeniz için hızlı, mobil uyumlu bir </span><span class="gt" data-en="website">websitesi</span><span data-en=" built for your business"></span></h1>
+    <p data-en="From first concept to launch, our team crafts websites for small businesses, startups and personal brands. Every site is effortless to manage and polished on every screen.">Küçük işletmeler, girişimler ve kişisel markalar için websitelerini fikirden yayına kadar ekip olarak hazırlıyoruz. Siteleriniz kolay yönetilir ve her ekranda kusursuz görünür.</p>
     <div class="actions">
       <a class="btn" href="#iletisim"><span data-en="Request a quote">Teklif al</span> <span class="ar" aria-hidden="true">→</span></a>
       <a class="btn ghost" href="#fiyatlar"><span data-en="Explore packages">Paketlere bak</span></a>
     </div>
   </div>
-  <figure class="pv" role="img" aria-label="Bilgisayar ve telefonda yayında olan örnek bir kafe web sitesi" data-en-label="An example café website, live on desktop and phone">
+  <figure class="pv" role="img" aria-label="Bilgisayar ve telefonda yayında olan örnek bir kafe websitesi" data-en-label="An example café website, live on desktop and phone">
     <div class="float">
     <div class="win">
       <div class="url"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><span class="live"></span><span data-en="yourbrand.com">markaniz.com</span></span></div>
@@ -424,7 +450,7 @@ main section:not(.hero){position:relative;isolation:isolate}
   <p class="muted lead" data-en="Every business deserves a layout that fits. Here are a few examples.">Her işletmeye uygun bir sayfa düzeni var. İşte birkaç örnek.</p>
   <div class="grid demo">
     <div class="card lift"><div class="th" aria-hidden="true"><div class="url"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><span class="live"></span><span data-en="yourbrand.com">markaniz.com</span></span></div><div class="mini" style="--mc:linear-gradient(120deg,#ff3d8b,#ff6f8a)"><div class="m-nav" data-en="Restaurant">Lokanta</div><div class="m-band" data-en="Home cooking, fresh every day">Ev yemekleri, her gün taze</div><div class="m-tiles"><i></i><i></i><i></i></div></div></div><div class="txt"><h3 data-en="Restaurant &amp; café">Restoran ve kafe</h3><p class="muted" data-en="An appetising showcase for your menu, location and reservations.">Menü, konum ve rezervasyon bilgisiyle iştah açan bir vitrin.</p></div></div>
-    <div class="card lift"><div class="th" aria-hidden="true"><div class="url"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><span class="live"></span><span data-en="yourbrand.com">markaniz.com</span></span></div><div class="mini" style="--mc:linear-gradient(120deg,#ff6f8a,#ffa98a)"><div class="m-nav" data-en="Personal website">Kişisel web sitesi</div><div class="m-band" data-en="Illustration and book covers">İllüstrasyon ve kitap kapakları</div><div class="m-tiles"><i></i><i></i><i></i></div></div></div><div class="txt"><h3 data-en="Personal portfolio">Kişisel tanıtım sitesi</h3><p class="muted" data-en="Your work and your story, brought together on one elegant page.">İşlerinizi ve hikâyenizi şık bir sayfada toplar.</p></div></div>
+    <div class="card lift"><div class="th" aria-hidden="true"><div class="url"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><span class="live"></span><span data-en="yourbrand.com">markaniz.com</span></span></div><div class="mini" style="--mc:linear-gradient(120deg,#ff6f8a,#ffa98a)"><div class="m-nav" data-en="Personal website">Kişisel websitesi</div><div class="m-band" data-en="Illustration and book covers">İllüstrasyon ve kitap kapakları</div><div class="m-tiles"><i></i><i></i><i></i></div></div></div><div class="txt"><h3 data-en="Personal portfolio">Kişisel tanıtım sitesi</h3><p class="muted" data-en="Your work and your story, brought together on one elegant page.">İşlerinizi ve hikâyenizi şık bir sayfada toplar.</p></div></div>
     <div class="card lift"><div class="th" aria-hidden="true"><div class="url"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><span class="live"></span><span data-en="yourbrand.com">markaniz.com</span></span></div><div class="mini" style="--mc:linear-gradient(120deg,#ffa98a,#b69cff)"><div class="m-nav" data-en="Ceramics studio">Seramik atölyesi</div><div class="m-band" data-en="Handmade ceramics">Elde yapılmış seramikler</div><div class="m-tiles"><i><span>₺450</span></i><i><span>₺320</span></i><i><span>₺280</span></i></div></div></div><div class="txt"><h3 data-en="Online store">Çevrim içi mağaza</h3><p class="muted" data-en="Your products, ready to sell with a built-in cart and checkout.">Ürünlerinizi listeler, sepet ve ödeme ile satışa hazır hâle getirir.</p></div></div>
   </div>
 </div></section>
@@ -451,7 +477,7 @@ main section:not(.hero){position:relative;isolation:isolate}
     <div class="card lift hl"><h3 data-en="Standard">Orta seviye</h3><div class="price">₺12.000 <small data-en="one-time fee">tek seferlik</small></div><ul><li data-en="Up to three pages">3 sayfaya kadar site</li><li data-en="Domain setup and launch">Alan adı ve yayına alma</li><li data-en="Essential SEO setup">Temel arama motoru ayarları</li></ul><a class="btn" data-pk="Orta seviye" href="#iletisim"><span data-en="Request a quote">Teklif al</span> <span class="ar" aria-hidden="true">→</span></a></div>
     <div class="card lift"><h3 data-en="Advanced">İleri seviye</h3><div class="price">₺25.000 <small data-en="one-time fee">tek seferlik</small></div><ul><li data-en="Product catalogue and shopping cart">Ürün listesi ve sepet</li><li data-en="Payment gateway integration">Ödeme entegrasyonu</li><li data-en="One month of dedicated support">1 ay destek</li></ul><a class="btn ghost" data-pk="İleri seviye" href="#iletisim"><span data-en="Request a quote">Teklif al</span> <span class="ar" aria-hidden="true">→</span></a></div>
   </div>
-  <p class="note" data-en="Pricing may vary depending on the type of website">Fiyatlar web sitesinin türüne göre değişebilir</p>
+  <p class="note" data-en="Pricing may vary depending on the type of website">Fiyatlar websitesinin türüne göre değişebilir</p>
 </div></section>
 
 <section id="sss"><div class="wrap faq">
@@ -482,7 +508,7 @@ main section:not(.hero){position:relative;isolation:isolate}
   <span>© 2026 Marka Adı</span>
   <a href="https://wa.me/905424652009" target="_blank" rel="noopener">WhatsApp: +90 542 465 20 09</a>
 </div></footer>
-<a class="fab" id="fab" href="https://wa.me/905424652009?text=Merhaba%2C%20web%20sitesi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın" data-en-label="Message us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3 6.6 3 11c0 2 .9 3.8 2.4 5.2L4.5 21l4.6-1.6c.9.3 1.9.4 2.9.4 5 0 9-3.6 9-8S17 3 12 3z"/></svg></a>
+<a class="fab" id="fab" href="https://wa.me/905424652009?text=Merhaba%2C%20websitesi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın" data-en-label="Message us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3 6.6 3 11c0 2 .9 3.8 2.4 5.2L4.5 21l4.6-1.6c.9.3 1.9.4 2.9.4 5 0 9-3.6 9-8S17 3 12 3z"/></svg></a>
 
 <div class="lm" id="lm" role="dialog" aria-modal="true" aria-labelledby="lmt" hidden>
   <div class="lm-card">
@@ -497,7 +523,7 @@ main section:not(.hero){position:relative;isolation:isolate}
   var KEY='site-lang';
   var root=document.documentElement;
   var TXT={
-    tr:{title:'Web Sitesi Tasarımı | Marka Adı',desc:'Küçük işletmeler, girişimler ve kişisel markalar için hızlı, mobil uyumlu web siteleri. Paketleri inceleyin, WhatsApp’tan teklif alın.',fab:'Merhaba, web sitesi hakkında bilgi almak istiyorum.',
+    tr:{title:'Websitesi Tasarımı | Marka Adı',desc:'Küçük işletmeler, girişimler ve kişisel markalar için hızlı, mobil uyumlu websiteleri. Paketleri inceleyin, WhatsApp’tan teklif alın.',fab:'Merhaba, websitesi hakkında bilgi almak istiyorum.',
       msg:function(n,p,m){return (n?'Merhaba, ben '+n+'. ':'Merhaba. ')+p+' paketi için teklif almak istiyorum.'+(m?' Projem: '+m:'')}},
     en:{title:'Website Design | Marka Adı',desc:'Fast, mobile-first websites for small businesses, startups and personal brands. Explore our packages and request a quote via WhatsApp.',fab:'Hello, I’d like to find out more about your web design services.',
       msg:function(n,p,m){return (n?'Hello, my name is '+n+'. ':'Hello. ')+'I’d like to request a quote for the '+p+' package.'+(m?' Project details: '+m:'')}}
@@ -615,6 +641,20 @@ main section:not(.hero){position:relative;isolation:isolate}
   if(hover)document.querySelectorAll('.lift').forEach(function(c){
     c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
   });
+})();
+</script>
+<script>
+/* Theme toggle */
+(function(){
+  var root=document.documentElement,btn=document.querySelector('.thm'),meta=document.querySelector('meta[name="theme-color"]');
+  function apply(light,save){
+    if(light)root.setAttribute('data-theme','light');else root.removeAttribute('data-theme');
+    btn.setAttribute('aria-pressed',light);
+    if(meta)meta.setAttribute('content',light?'#faf6f9':'#0e0a12');
+    if(save){try{localStorage.setItem('site-theme',light?'light':'dark')}catch(e){}}
+  }
+  apply(root.getAttribute('data-theme')==='light',false);
+  btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')!=='light',true)});
 })();
 </script>
 <script>
