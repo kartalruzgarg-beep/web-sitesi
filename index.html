@@ -148,9 +148,13 @@ main section:not(.hero) h2::before{content:"0" counter(sec);display:block;width:
 .m-nav{padding:8px 12px;font:500 13px/1 var(--serif)}
 .m-band{margin:0 12px;border-radius:8px;background:var(--mc);color:#14091a;padding:16px;font:400 16px/1.2 var(--serif)}
 .m-band.ph{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;aspect-ratio:16/7;background:#0e0a12;color:#fff;text-shadow:0 1px 8px rgba(14,10,18,.6)}
-.m-band.ph img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.ph>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.s-hero.ph,.p-hero.ph{position:relative;isolation:isolate;overflow:hidden;background:#0e0a12;color:#fff;text-shadow:0 1px 8px rgba(14,10,18,.6)}
+.s-hero.ph{grid-template-columns:1fr;min-height:180px}
+.s-hero.ph .s-k{color:rgba(255,255,255,.78)}
+.p-hero.ph>img{object-position:85% 50%}
 /* darken the left so the white headline stays readable; the card's own gradient stays as a thin accent line */
-.m-band.ph::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(14,10,18,.8),rgba(14,10,18,0) 65%),linear-gradient(90deg,rgba(14,10,18,.7),rgba(14,10,18,0) 60%)}
+.ph::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(14,10,18,.8),rgba(14,10,18,0) 65%),linear-gradient(90deg,rgba(14,10,18,.7),rgba(14,10,18,0) 60%)}
 .m-band.ph::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--mc)}
 .m-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px 12px 0}
 .m-tiles i{position:relative;height:48px;border-radius:6px;background:rgba(255,255,255,.06);font-style:normal}
@@ -370,7 +374,6 @@ html[data-theme="light"] .thm .moon{display:block}
   section{padding:64px 0}
   .s-body{grid-template-columns:1fr}
   .s-info{display:none}
-  .s-hero svg{width:64px;height:54px}
 }
 @media(max-width:560px){.phone{display:none}.s-nav span{display:none}}
 @media(prefers-reduced-motion:reduce){
@@ -416,9 +419,9 @@ html[data-theme="light"] .thm .moon{display:block}
       <div class="url"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><span class="live"></span><span data-en="yourbrand.com">markaniz.com</span></span></div>
       <div class="site">
         <div class="s-nav"><b data-en="Café">Kafe</b><span data-en="Menu">Menü</span><span data-en="Location">Konum</span><span data-en="Reservations">Rezervasyon</span></div>
-        <div class="s-hero">
+        <div class="s-hero ph">
+          <img src="img/kafe.webp" width="1200" height="675" decoding="async" alt="Mum ışığında Türk kahvesi, filtre kahve ve bir dilim San Sebastian cheesecake" aria-label="Mum ışığında Türk kahvesi, filtre kahve ve bir dilim San Sebastian cheesecake" data-en-label="Turkish coffee, filter coffee and a slice of San Sebastian cheesecake by candlelight">
           <div><p class="s-k" data-en="Freshly roasted coffee">Taze kavrulmuş kahve</p><p class="s-h" data-en="Your neighbourhood café">Mahallenin kahvecisi</p><span class="s-btn" data-en="View the menu">Menüyü gör</span></div>
-          <svg viewBox="0 0 96 80" width="96" height="80" aria-hidden="true"><ellipse cx="44" cy="72" rx="40" ry="6" fill="rgba(20,9,26,.25)"/><path d="M16 30h56v14c0 15-12.5 26-28 26S16 59 16 44z" fill="#0e0a12"/><path d="M71 37h5a9 9 0 0 1 0 18h-7" fill="none" stroke="#0e0a12" stroke-width="5"/><ellipse cx="44" cy="30" rx="28" ry="5" fill="#b07a4f"/><path d="M36 6c-4 5 4 8 0 14M50 4c-4 6 4 9 0 16" fill="none" stroke="#0e0a12" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>
         </div>
         <div class="s-body">
           <div class="s-menu"><div><span data-en="Turkish coffee">Türk kahvesi</span><span>₺60</span></div><div><span data-en="Filter coffee">Filtre kahve</span><span>₺75</span></div><div><span>San Sebastian cheesecake</span><span>₺110</span></div></div>
@@ -429,7 +432,7 @@ html[data-theme="light"] .thm .moon{display:block}
     </div>
     <div class="phone" aria-hidden="true">
       <div class="p-nav"><span data-en="Café">Kafe</span><i></i></div>
-      <div class="p-hero"><p data-en="Your neighbourhood café">Mahallenin kahvecisi</p><span data-en="View the menu">Menüyü gör</span></div>
+      <div class="p-hero ph"><img src="img/kafe.webp" width="1200" height="675" decoding="async" alt=""><p data-en="Your neighbourhood café">Mahallenin kahvecisi</p><span data-en="View the menu">Menüyü gör</span></div>
       <div class="p-menu"><div><span data-en="Turkish coffee">Türk kahvesi</span><span>₺60</span></div><div><span data-en="Filter coffee">Filtre kahve</span><span>₺75</span></div></div>
     </div>
   </figure>
